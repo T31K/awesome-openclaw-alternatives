@@ -124,6 +124,13 @@ OpenClaw (formerly Clawdbot → Moltbot) sparked an ecosystem explosion. From a 
 ---
 
 
+### Rakazo
+**TypeScript | Docker, desktop and mobile apps**
+- [Github](https://github.com/elie222/rakazo)
+- Open-source alternative to Grok Bot, OpenClaw and Hermes Agent
+- Each bot has its own memory, routines, apps and computer, and sets itself up through chat
+- Works with any model, including local ones via Ollama
+
 ## Performance Comparison
 
 | Project | Language | Binary Size | RAM | Startup | Stars |
